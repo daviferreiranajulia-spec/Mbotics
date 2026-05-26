@@ -1,0 +1,505 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Monoton&family=Poppins:wght@300;400;500;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+
+  color:#e2e8f0;
+
+  overflow-x:hidden;
+
+  background:linear-gradient(
+    270deg,
+    #ff00cc,
+    #3333ff,
+    #00ffff,
+    #ff0066,
+    #7c3aed,
+    #00ffcc
+  );
+
+  background-size:1200% 1200%;
+
+  animation:bgAnim 8s linear infinite;
+}
+
+/* FUNDO ANIMADO */
+
+@keyframes bgAnim{
+
+  0%{
+    background-position:0% 50%;
+  }
+
+  25%{
+    background-position:50% 100%;
+  }
+
+  50%{
+    background-position:100% 50%;
+  }
+
+  75%{
+    background-position:50% 0%;
+  }
+
+  100%{
+    background-position:0% 50%;
+  }
+
+}
+
+/* HEADER */
+
+header{
+  background:rgba(0,0,0,0.65);
+
+  backdrop-filter:blur(14px);
+
+  padding:50px 20px;
+
+  text-align:center;
+
+  border-bottom:2px solid #ff00cc;
+
+  box-shadow:
+    0 0 20px rgba(255,0,204,0.4);
+}
+
+header h1{
+  font-family:'Monoton', cursive;
+
+  font-size:3.5rem;
+
+  color:white;
+
+  text-shadow:
+    0 0 10px #ff00cc,
+    0 0 20px #00ffff,
+    0 0 40px #7c3aed;
+
+  margin-bottom:20px;
+}
+
+header p{
+  font-family:'Orbitron', sans-serif;
+
+  letter-spacing:2px;
+
+  color:#dbeafe;
+}
+
+/* MENU */
+
+nav{
+  background:rgba(0,0,0,0.72);
+
+  padding:18px;
+
+  text-align:center;
+
+  backdrop-filter:blur(10px);
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.08);
+}
+
+nav a{
+  font-family:'Orbitron', sans-serif;
+
+  color:#00ffff;
+
+  margin:0 20px;
+
+  text-decoration:none;
+
+  font-size:18px;
+
+  transition:0.35s;
+}
+
+nav a:hover{
+  color:#ff00cc;
+
+  text-shadow:
+    0 0 10px #ff00cc,
+    0 0 20px #00ffff;
+}
+
+/* HERO */
+
+.hero{
+  padding:100px 20px 50px;
+
+  text-align:center;
+}
+
+.hero-texto{
+  max-width:850px;
+
+  margin:auto;
+}
+
+.hero-texto h2{
+  font-family:'Orbitron', sans-serif;
+
+  font-size:4.5rem;
+
+  color:white;
+
+  margin-bottom:30px;
+
+  text-shadow:
+    0 0 15px #00ffff,
+    0 0 35px #ff00cc;
+}
+
+.hero-texto p{
+  font-size:1.2rem;
+
+  line-height:2;
+
+  color:#e0f2fe;
+}
+
+/* VIDEO + TEXTO */
+
+.video-area{
+  display:grid;
+
+  grid-template-columns:1fr 1fr;
+
+  gap:40px;
+
+  padding:70px 60px;
+
+  align-items:stretch;
+}
+
+/* CARD BASE */
+
+.video-card,
+.texto-card,
+.evento{
+  background:rgba(0,0,0,0.55);
+
+  backdrop-filter:blur(14px);
+
+  border-radius:30px;
+
+  position:relative;
+
+  overflow:hidden;
+
+  box-shadow:
+    0 0 20px rgba(0,255,255,0.15),
+    0 0 40px rgba(255,0,204,0.1);
+
+  transition:0.4s;
+}
+
+/* BORDA NEON */
+
+.video-card::after,
+.texto-card::after,
+.evento::after{
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  border-radius:30px;
+
+  padding:2px;
+
+  background:
+    linear-gradient(
+      45deg,
+      #ff00cc,
+      #00ffff,
+      #7c3aed,
+      #ff0066
+    );
+
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+  -webkit-mask-composite:xor;
+
+  mask-composite:exclude;
+}
+
+/* HOVER */
+
+.video-card:hover,
+.texto-card:hover,
+.evento:hover{
+  transform:
+    translateY(-10px)
+    scale(1.02);
+
+  box-shadow:
+    0 0 25px #ff00cc,
+    0 0 50px #00ffff,
+    0 0 70px rgba(124,58,237,0.6);
+}
+
+/* VIDEO */
+
+.video-card{
+  padding:20px;
+}
+
+.video-placeholder{
+  height:420px;
+
+  border-radius:20px;
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  text-align:center;
+
+  font-family:'Orbitron', sans-serif;
+
+  font-size:2.7rem;
+
+  color:white;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,0,204,0.4),
+      rgba(0,255,255,0.4)
+    );
+
+  text-shadow:
+    0 0 15px #00ffff;
+}
+
+/* TEXTO */
+
+.texto-card{
+  padding:45px;
+}
+
+.texto-card h3{
+  font-family:'Orbitron', sans-serif;
+
+  font-size:2.5rem;
+
+  color:white;
+
+  margin-bottom:25px;
+
+  text-shadow:
+    0 0 12px #00ffff;
+}
+
+.texto-card p,
+.texto-card li{
+  line-height:2;
+
+  color:#dbeafe;
+}
+
+.texto-card ul{
+  margin-top:20px;
+
+  padding-left:25px;
+}
+
+/* CALENDARIO */
+
+.calendario-section{
+  padding:40px 60px 120px;
+}
+
+.calendario-section h2{
+  font-family:'Orbitron', sans-serif;
+
+  text-align:center;
+
+  font-size:4rem;
+
+  margin-bottom:60px;
+
+  color:white;
+
+  text-shadow:
+    0 0 15px #ff00cc,
+    0 0 25px #00ffff;
+}
+
+.calendario{
+  display:flex;
+
+  flex-direction:column;
+
+  gap:30px;
+}
+
+/* EVENTOS */
+
+.evento{
+  display:flex;
+
+  align-items:center;
+
+  gap:30px;
+
+  padding:30px;
+}
+
+/* DATA */
+
+.data{
+  min-width:160px;
+
+  height:120px;
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  border-radius:20px;
+
+  font-family:'Orbitron', sans-serif;
+
+  font-size:2.2rem;
+
+  color:#00ffff;
+
+  background:
+    rgba(255,255,255,0.05);
+
+  text-shadow:
+    0 0 10px #00ffff;
+
+  outline:none;
+}
+
+/* INFO */
+
+.info{
+  flex:1;
+}
+
+.info h3{
+  font-family:'Orbitron', sans-serif;
+
+  font-size:2rem;
+
+  color:white;
+
+  margin-bottom:10px;
+
+  outline:none;
+}
+
+.info p{
+  line-height:1.8;
+
+  color:#dbeafe;
+
+  outline:none;
+}
+
+/* EDITAVEL */
+
+[contenteditable="true"]{
+  transition:0.25s;
+}
+
+[contenteditable="true"]:hover{
+  background:
+    rgba(255,255,255,0.05);
+}
+
+[contenteditable="true"]:focus{
+  background:
+    rgba(255,255,255,0.08);
+
+  border-radius:10px;
+
+  padding:4px;
+
+  box-shadow:
+    0 0 15px rgba(0,255,255,0.3);
+}
+
+/* FOOTER */
+
+footer{
+  background:rgba(0,0,0,0.7);
+
+  text-align:center;
+
+  padding:25px;
+
+  color:#cbd5f5;
+
+  border-top:
+    1px solid rgba(255,255,255,0.08);
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1000px){
+
+  .video-area{
+    grid-template-columns:1fr;
+  }
+
+  .hero-texto h2{
+    font-size:3rem;
+  }
+
+  .calendario-section h2{
+    font-size:3rem;
+  }
+
+  .evento{
+    flex-direction:column;
+
+    align-items:flex-start;
+  }
+
+  .data{
+    width:100%;
+  }
+
+}
+
+@media(max-width:700px){
+
+  header h1{
+    font-size:2.5rem;
+  }
+
+  .hero-texto h2{
+    font-size:2.2rem;
+  }
+
+  nav a{
+    display:inline-block;
+
+    margin:10px;
+  }
+
+  .video-area,
+  .calendario-section{
+    padding:40px 20px;
+  }
+
+}

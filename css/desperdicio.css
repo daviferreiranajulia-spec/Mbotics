@@ -1,0 +1,776 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@500;700&family=Montserrat:wght@300;400;500;700;900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+    background:#f6f0e7;
+
+    font-family:'Montserrat', sans-serif;
+
+    overflow-x:hidden;
+
+    color:#1c1c1c;
+
+    position:relative;
+}
+
+/* TEXTURA */
+
+body::before{
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:url('../img/paper-texture.jpg');
+
+    opacity:0.15;
+
+    z-index:-3;
+
+    pointer-events:none;
+}
+
+/* MANCHAS */
+
+body::after{
+    content:"";
+
+    position:fixed;
+
+    width:800px;
+    height:800px;
+
+    background:
+    radial-gradient(circle,#ff4da6 0%, transparent 70%);
+
+    top:-250px;
+    left:-250px;
+
+    opacity:0.25;
+
+    filter:blur(90px);
+
+    z-index:-2;
+}
+
+/* PALAVRAS GIGANTES */
+
+.bg-palavra{
+    position:fixed;
+
+    font-family:'Bebas Neue', cursive;
+
+    font-size:10rem;
+
+    color:rgba(0,0,0,0.04);
+
+    z-index:-1;
+
+    letter-spacing:10px;
+}
+
+.um{
+    top:10%;
+    right:-180px;
+
+    transform:rotate(-90deg);
+}
+
+.dois{
+    bottom:5%;
+    left:-150px;
+
+    transform:rotate(90deg);
+}
+
+.tres{
+    top:45%;
+    left:10%;
+
+    transform:rotate(-8deg);
+}
+
+/* MENU */
+
+nav{
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    padding:30px;
+
+    position:relative;
+
+    z-index:10;
+}
+
+nav a{
+    text-decoration:none;
+
+    color:#111;
+
+    background:white;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    font-weight:700;
+
+    box-shadow:
+    8px 8px 0px #ff69b4;
+
+    transition:0.3s;
+}
+
+nav a:hover{
+    transform:
+    rotate(-5deg)
+    translateY(-8px);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+
+    padding:70px 8%;
+
+    position:relative;
+}
+
+/* HERO TEXTO */
+
+.hero-texto{
+    max-width:720px;
+
+    position:relative;
+
+    z-index:5;
+}
+
+.tag{
+    display:inline-block;
+
+    background:#ffcc00;
+
+    padding:14px 25px;
+
+    font-weight:900;
+
+    transform:rotate(-5deg);
+
+    margin-bottom:30px;
+
+    box-shadow:
+    8px 8px 0px rgba(0,0,0,0.12);
+}
+
+.hero-texto h1{
+    font-family:'Bebas Neue', cursive;
+
+    font-size:10rem;
+
+    line-height:0.82;
+
+    color:#ff3f8e;
+
+    text-shadow:
+    7px 7px 0px white,
+    14px 14px 0px rgba(0,0,0,0.08);
+
+    transform:rotate(-2deg);
+}
+
+.hero-texto p{
+    margin-top:30px;
+
+    font-size:1.3rem;
+
+    max-width:500px;
+
+    line-height:1.8;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:30px;
+
+    transform:rotate(2deg);
+
+    box-shadow:
+    12px 12px 0px rgba(0,0,0,0.08);
+}
+
+/* DADOS */
+
+.dados{
+    display:flex;
+
+    gap:25px;
+
+    margin-top:40px;
+
+    flex-wrap:wrap;
+}
+
+.dado{
+    background:#fff1a8;
+
+    padding:25px;
+
+    border-radius:30px;
+
+    width:220px;
+
+    transform:rotate(-4deg);
+
+    box-shadow:
+    12px 12px 0px rgba(0,0,0,0.08);
+}
+
+.dado.azul{
+    background:#cfefff;
+
+    transform:rotate(4deg);
+}
+
+.dado h2{
+    font-family:'Bebas Neue', cursive;
+
+    font-size:4rem;
+
+    color:#ff3f8e;
+
+    line-height:1;
+}
+
+.dado span{
+    font-weight:600;
+
+    line-height:1.6;
+
+    display:block;
+
+    margin-top:10px;
+}
+
+/* HERO IMG */
+
+.hero-img{
+    position:absolute;
+
+    top:120px;
+    right:8%;
+
+    transform:rotate(8deg);
+}
+
+.hero-img::before{
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+    height:40px;
+
+    background:
+    rgba(255,240,130,0.8);
+
+    top:-15px;
+    left:110px;
+
+    transform:rotate(-8deg);
+
+    z-index:2;
+}
+
+.hero-img img{
+    width:450px;
+
+    border:15px solid white;
+
+    box-shadow:
+    0 30px 50px rgba(0,0,0,0.2);
+}
+
+/* ADESIVOS */
+
+.adesivo{
+    position:absolute;
+
+    z-index:9;
+
+    font-weight:900;
+}
+
+.estrela{
+    top:70px;
+    right:480px;
+
+    font-size:7rem;
+
+    color:#ffcc00;
+
+    transform:rotate(15deg);
+}
+
+.fita{
+    background:#00cfff;
+
+    color:white;
+
+    padding:20px;
+
+    border-radius:30px;
+
+    top:540px;
+    right:180px;
+
+    transform:rotate(-12deg);
+
+    box-shadow:
+    12px 12px 0px rgba(0,0,0,0.12);
+}
+
+/* MURAL */
+
+.mural{
+    padding:120px 8%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:220px;
+}
+
+/* BLOCOS */
+
+.bloco{
+    position:relative;
+
+    min-height:600px;
+}
+
+/* IMAGENS */
+
+.imagem{
+    position:absolute;
+}
+
+.imagem img{
+    width:430px;
+
+    border:15px solid white;
+
+    box-shadow:
+    0 30px 45px rgba(0,0,0,0.18);
+}
+
+.esquerda{
+    left:0;
+
+    transform:rotate(-8deg);
+}
+
+.direita{
+    right:0;
+
+    transform:rotate(8deg);
+}
+
+.gigante{
+    left:5%;
+
+    transform:rotate(-5deg);
+}
+
+.gigante img{
+    width:520px;
+}
+
+/* TEXTOS */
+
+.texto{
+    position:absolute;
+
+    max-width:520px;
+
+    padding:40px;
+
+    border-radius:35px;
+
+    box-shadow:
+    0 25px 40px rgba(0,0,0,0.12);
+}
+
+.texto h2{
+    font-family:'Caveat', cursive;
+
+    font-size:4.2rem;
+
+    line-height:0.9;
+
+    margin-bottom:20px;
+}
+
+.texto p,
+.texto li{
+    font-size:1.05rem;
+
+    line-height:1.9;
+}
+
+.texto ul{
+    padding-left:20px;
+}
+
+/* POSIÇÕES */
+
+.bloco1 .texto{
+    top:120px;
+    right:5%;
+}
+
+.bloco2 .texto{
+    top:50px;
+    left:5%;
+}
+
+.bloco3 .texto{
+    top:120px;
+    right:5%;
+}
+
+/* CORES */
+
+.amarelo{
+    background:#fff0a8;
+
+    transform:rotate(4deg);
+}
+
+.rosa{
+    background:#ffd2e7;
+
+    transform:rotate(-5deg);
+}
+
+.azul{
+    background:#d7f4ff;
+
+    transform:rotate(5deg);
+}
+
+/* TAGS */
+
+.mini-tag{
+    display:inline-block;
+
+    padding:10px 18px;
+
+    border-radius:50px;
+
+    font-size:0.9rem;
+
+    font-weight:800;
+
+    background:#111;
+
+    color:white;
+
+    margin-bottom:18px;
+}
+
+.azulzinho{
+    background:#0099ff;
+}
+
+.verde{
+    background:#00b894;
+}
+
+.roxo{
+    background:#8e44ad;
+}
+
+/* STICKER */
+
+.sticker{
+    position:absolute;
+
+    bottom:-50px;
+    right:15%;
+
+    background:#111;
+
+    color:white;
+
+    padding:30px;
+
+    border-radius:50%;
+
+    width:200px;
+    height:200px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    font-weight:900;
+
+    transform:rotate(-10deg);
+
+    box-shadow:
+    15px 15px 0px #ffcc00;
+}
+
+/* CARTAZ */
+
+.cartaz{
+    background:white;
+
+    padding:50px;
+
+    border-radius:40px;
+
+    max-width:600px;
+
+    transform:rotate(-4deg);
+
+    box-shadow:
+    0 30px 45px rgba(0,0,0,0.12);
+}
+
+.cartaz h2{
+    font-family:'Caveat', cursive;
+
+    font-size:4.5rem;
+
+    line-height:0.9;
+
+    margin:15px 0 20px;
+
+    color:#ff3f8e;
+}
+
+.cartaz p{
+    line-height:1.9;
+
+    margin-bottom:15px;
+}
+
+/* FRASE */
+
+.frase{
+    position:absolute;
+
+    right:0;
+    top:-30px;
+
+    font-family:'Bebas Neue', cursive;
+
+    font-size:7rem;
+
+    line-height:0.9;
+
+    color:#ffcc00;
+
+    transform:rotate(8deg);
+}
+
+/* MANIFESTO */
+
+.manifesto{
+    background:#ff3f8e;
+
+    color:white;
+
+    padding:70px;
+
+    border-radius:50px;
+
+    transform:rotate(-3deg);
+
+    box-shadow:
+    0 35px 50px rgba(0,0,0,0.15);
+}
+
+.manifesto h2{
+    font-family:'Caveat', cursive;
+
+    font-size:5rem;
+
+    line-height:1;
+
+    margin-bottom:25px;
+}
+
+.manifesto p{
+    font-size:1.2rem;
+
+    font-weight:500;
+}
+
+/* FINAL */
+
+.final{
+    padding:0 8% 140px;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.paper{
+    background:white;
+
+    padding:80px;
+
+    border-radius:45px;
+
+    transform:rotate(-3deg);
+
+    position:relative;
+
+    text-align:center;
+
+    box-shadow:
+    0 35px 55px rgba(0,0,0,0.15);
+}
+
+.paper::before{
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+    height:45px;
+
+    background:
+    rgba(255,240,130,0.8);
+
+    top:-20px;
+    left:130px;
+
+    transform:rotate(-7deg);
+}
+
+.paper h2{
+    font-family:'Bebas Neue', cursive;
+
+    font-size:6rem;
+
+    line-height:0.9;
+
+    color:#ff3f8e;
+
+    margin-bottom:25px;
+}
+
+.paper p{
+    font-size:1.2rem;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1100px){
+
+    .hero-img{
+        position:relative;
+
+        top:auto;
+        right:auto;
+
+        margin-top:70px;
+
+        display:flex;
+
+        justify-content:center;
+    }
+
+    .hero-texto h1{
+        font-size:5.5rem;
+    }
+
+    .bloco{
+        min-height:auto;
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:40px;
+    }
+
+    .imagem,
+    .texto,
+    .frase,
+    .sticker{
+        position:relative !important;
+
+        top:auto !important;
+        left:auto !important;
+        right:auto !important;
+        bottom:auto !important;
+    }
+
+    .imagem img{
+        width:100%;
+        max-width:420px;
+    }
+
+    .paper h2,
+    .manifesto h2{
+        font-size:3.5rem;
+    }
+
+}
+
+#video{
+    margin-top: 100px;
+}
+
+.imgesquerda{
+    width: 800px;
+}
+
+.maça{
+    width: inherit;
+}
+
+.imgdireita{
+    width: 750px;
+}
+
+.batata{
+    width: inherit;
+    position: absolute;
+    left: 550px;
+    z-index:-1;
+}
+
+.imgigante{
+    width: 800px;
+}
+
+.caqui{
+    width: inherit;
+}
